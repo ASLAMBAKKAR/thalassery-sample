@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admin Panel</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🏨 THALASSERY HOTEL</h1>
+
+<p>Admin Dashboard</p>
+
+</header>
+
+<div class="dashboard">
+
+    <!-- LEFT -->
+
+    <div class="menu-panel">
+
+        <h2>🍽 Menu Items</h2>
+
+        <div id="adminMenu"></div>
+
+        <hr>
+
+        <h3>Add New Item</h3>
+
+        <input
+        id="itemName"
+        placeholder="Item Name">
+
+        <input
+        id="itemPrice"
+        type="number"
+        placeholder="Price">
+
+        <button onclick="addItem()">
+            ➕ Add Item
+        </button>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="settings-panel">
+
+        <div class="admin-settings">
+
+            <h2>⚙ Settings</h2>
+
+            <label>Hotel Name</label>
+
+            <input
+            id="hotelName"
+            value="THALASSERY HOTEL">
+
+            <label>Admin Username</label>
+
+            <input
+            id="newUsername">
+
+            <label>Current Password</label>
+
+            <input
+            id="currentPassword"
+            type="password">
+
+            <label>New Password</label>
+
+            <input
+            id="newPassword"
+            type="password">
+
+            <label>Confirm Password</label>
+
+            <input
+            id="confirmPassword"
+            type="password">
+
+            <button onclick="saveAdminSettings()">
+
+                💾 Save Settings
+
+            </button>
+
+        </div>
+
+        <div class="admin-settings">
+
+            <h2>📊 Reports</h2>
+
+            <button
+            onclick="location.href='reports.html'">
+
+                View Reports
+
+            </button>
+
+        </div>
+
+        <div class="admin-settings">
+
+            <h2>🚪 Logout</h2>
+
+            <button onclick="logout()">
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

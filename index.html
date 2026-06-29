@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thalassery Hotel</title>
+    <link rel="icon" href="IMAGES/ChatGPT Image Jun 29, 2026, 05_01_39 AM.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🏨 THALASSERY HOTEL</h1>
+    <p>Daily Sales Counter</p>
+    <button id="adminBtn">
+        🔐 Admin
+    </button>
+
+</header>
+
+<div class="container">
+
+    <div id="menuList"></div>
+
+    <div class="summary">
+
+        <h2>Today's Summary</h2>
+
+        <div class="row">
+            <span>Total Items</span>
+            <strong id="totalItems">0</strong>
+        </div>
+
+        <div class="row">
+            <span>Total Sales</span>
+            <strong>₹ <span id="totalAmount">0</span></strong>
+        </div>
+
+        <hr>
+
+        <label>💵 Cash</label>
+        <input type="number" id="cash" placeholder="Enter Cash">
+
+        <label>📱 UPI</label>
+        <input type="number" id="upi" placeholder="Enter UPI">
+
+        <div class="row">
+            <span>Difference</span>
+            <strong id="difference">₹0</strong>
+        </div>
+
+        <button id="saveBtn">💾 Save Day</button>
+        <button id="shareBtn">📤 Share Report</button>
+        <button id="resetBtn" class="danger">🔄 Reset Day</button>
+        <button onclick="location.href='reports.html'">
+📅 Reports
+</button>
+<div id="loginModal" class="modal">
+    <div class="modalBox">
+        <h2>Admin Login</h2>
+
+        <input id="username" placeholder="Username">
+        <input id="password" type="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+        <button onclick="closeLogin()">Cancel</button>
+    </div>
+</div>
+
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</div>
+</body>
+</html>
